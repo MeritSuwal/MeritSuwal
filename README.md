@@ -1,6 +1,6 @@
 ### Hi 👋, I'm Merit Suwal
 
-• 📑 Portfolio under Construction : https://meritsuwal.github.io/april/ <br />
+• 📑 Portfolio under Construction : <br />
 • 🌱 I’m currently learning **ML algorithms.**. <br />
 • 📫 How to reach me : suwal.merit@gmail.com <br />
 <!--
