@@ -1,7 +1,14 @@
 <div align="center">
 
-<!-- Animated Dusk Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:20212B,48:534145,100:9E6752&height=210&section=header&text=Merit%20Singh%20Suwal&fontSize=44&fontColor=FED7A5&fontAlignY=38&desc=AI%20/%20ML%20Engineer%20%C2%B7%20Kathmandu%2C%20Nepal&descSize=16&descColor=F4EDE2&descAlignY=58&animation=fadeIn" alt="Merit Singh Suwal — AI / ML Engineer" />
+<!-- Animated Floating & Blinking Pixel Robot Avatar (Exact Portfolio Mascot) -->
+<a href="https://meritsuwal.com.np">
+  <img src="https://meritsuwal.com.np/assets/mascot.svg" width="108" alt="Merit Suwal animated pixel robot avatar" />
+</a>
+
+<!-- Dusk Header Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:20212B,48:534145,100:9E6752&height=135&text=Merit%20Singh%20Suwal&fontSize=42&fontColor=FED7A5&fontAlignY=44&desc=AI%20/%20ML%20Engineer%20%C2%B7%20Kathmandu%2C%20Nepal&descSize=16&descColor=F4EDE2&descAlignY=72&animation=fadeIn" alt="Merit Singh Suwal — AI / ML Engineer" />
+
+<br/>
 
 <!-- Animated Typing Tagline -->
 <a href="https://meritsuwal.com.np">
