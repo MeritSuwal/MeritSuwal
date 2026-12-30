@@ -34,7 +34,7 @@
 
 - 🧠 **AI / ML Engineer** turning neural architectures into real-world applications across **Computer Vision**, **NLP**, **Audio Classification**, and **Recommender Systems**.
 - ⚙️ Backed by production **Backend & Web Engineering** (`.NET`, `ASP.NET Core`, `Blazor`, `FastAPI`, `SQL Server`) for reliable, scalable delivery.
-- 🎓 **B.E. in Computer Engineering** — Kathmandu Engineering College (`83.70%`) · Kathmandu, Nepal.
+- 🎓 **B.E. in Computer Engineering** — Kathmandu Engineering College · Kathmandu, Nepal.
 - 🌐 Explore interactive case studies & benchmarks at **[meritsuwal.com.np](https://meritsuwal.com.np)**.
 
 ---
